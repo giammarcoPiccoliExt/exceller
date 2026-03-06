@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Excel Row Editor</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Excel Row Editor</h1>
+    <p class="subtitle">Upload an <strong>.xlsx</strong> file, edit rows, and add a numeric value per row.</p>
+
+    <section class="controls">
+      <label for="fileInput">Select XLSX file</label>
+      <input id="fileInput" type="file" accept=".xlsx,.xls" />
+
+      <label for="sheetSelect">Sheet</label>
+      <select id="sheetSelect" disabled>
+        <option value="">Select a sheet</option>
+      </select>
+
+      <button id="downloadXlsxBtn" type="button" disabled>Download XLSX</button>
+    </section>
+
+    <p id="status" class="status">No file loaded.</p>
+
+    <section class="table-wrap">
+      <table id="dataTable" aria-live="polite"></table>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
